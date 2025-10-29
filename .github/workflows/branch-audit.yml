@@ -31,7 +31,7 @@ jobs:
           ./scripts/audit-branches.sh
           
       - name: Upload Audit Report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: branch-audit-report
           path: branch-audit.md
