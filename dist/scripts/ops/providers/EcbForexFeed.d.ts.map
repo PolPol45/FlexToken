@@ -1,0 +1,1 @@
+{"version":3,"file":"EcbForexFeed.d.ts","sourceRoot":"","sources":["../../../../scripts/ops/providers/EcbForexFeed.ts"],"names":[],"mappings":"AAGA,MAAM,WAAW,QAAQ;IACvB,QAAQ,CAAC,KAAK,EAAE,MAAM,CAAC;IACvB,QAAQ,CAAC,SAAS,EAAE,MAAM,CAAC;CAC5B;AA2BD,wBAAgB,WAAW,CAAC,MAAM,EAAE,MAAM,GAAG,QAAQ,GAAG,IAAI,CAI3D;AAED,wBAAgB,aAAa,IAAI,IAAI,CAEpC"}

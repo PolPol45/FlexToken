@@ -1,0 +1,11 @@
+{
+  "EURUSD": { "price": 1.0842, "timestamp": "2025-01-15T16:00:00Z" },
+  "GBPUSD": { "price": 1.2661, "timestamp": "2025-01-15T16:00:00Z" },
+  "CHFUSD": { "price": 1.1395, "timestamp": "2025-01-15T16:00:00Z" },
+  "SEKUSD": { "price": 0.0959, "timestamp": "2025-01-15T16:00:00Z" },
+  "NOKUSD": { "price": 0.0904, "timestamp": "2025-01-15T16:00:00Z" },
+  "JPYUSD": { "price": 0.0068, "timestamp": "2025-01-15T16:00:00Z" },
+  "CNYUSD": { "price": 0.1379, "timestamp": "2025-01-15T16:00:00Z" },
+  "KRWUSD": { "price": 0.00074, "timestamp": "2025-01-15T16:00:00Z" },
+  "SGDUSD": { "price": 0.7416, "timestamp": "2025-01-15T16:00:00Z" }
+}

@@ -1,0 +1,20 @@
+{
+  "register": false,
+  "sign": false,
+  "proofs": [
+    {
+      "basket": "EUFX",
+      "file": "./proofs/2025Q1.pdf",
+      "uri": "ipfs://asiaflex/proofs/2025Q1",
+      "register": true,
+      "sign": true
+    },
+    {
+      "basket": "ASFX",
+      "file": "./proofs/2025Q1-asfx.pdf",
+      "uri": "ipfs://asiaflex/proofs/2025Q1-asfx",
+      "register": true,
+      "sign": false
+    }
+  ]
+}

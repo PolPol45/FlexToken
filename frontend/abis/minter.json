@@ -1,0 +1,19 @@
+[
+  {
+    "type": "function",
+    "name": "quoteMUSDForBasket",
+    "stateMutability": "view",
+    "inputs": [{ "name": "musdAmount", "type": "uint256" }],
+    "outputs": [{ "type": "uint256" }]
+  },
+  {
+    "type": "function",
+    "name": "buyWithMUSD",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      { "name": "musdAmount", "type": "uint256" },
+      { "name": "to", "type": "address" }
+    ],
+    "outputs": [{ "type": "uint256" }]
+  }
+]

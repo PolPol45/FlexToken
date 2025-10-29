@@ -1,0 +1,20 @@
+network: sepolia
+environment:
+  BASKET_MANAGER: 0x2A1C0B9f4f0a248135D6C74a53f1D8A1fC7A8F4b
+  TOK_EUFX: 0x81E87b5A9f2F949E9d8C863C32DccAAb777d19C1
+  TOK_ASFX: 0x4b114d4C23A520730C43dfF5c257F0d89A293585
+operations:
+  - action: set-env
+    values:
+      DRY_RUN: "true"
+  - action: update-eufx
+  - action: register-baskets
+    autoSeedOracle: true
+  - action: mint
+    basket: EUFX
+    amount: 100
+    beneficiary: 0x1F3F5F82F764Ae3D5A70f7a342E3a36b6D3162b1
+    proofHash: 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  - action: monitor
+    outputJson: true
+    outputFile: reports/monitor/latest.json

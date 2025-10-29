@@ -1,0 +1,46 @@
+{
+  "name": "asiaflex-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "prepare": "playwright install --with-deps"
+  },
+  "dependencies": {
+    "@rainbow-me/rainbowkit": "^2.0.6",
+    "@tanstack/react-query": "^5.30.1",
+    "autoprefixer": "^10.4.17",
+    "clsx": "^2.1.0",
+    "next": "^14.1.0",
+    "postcss": "^8.4.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hot-toast": "^2.4.1",
+    "tailwindcss": "^3.4.1",
+    "viem": "^2.9.3",
+    "wagmi": "^2.9.0",
+    "zod": "^3.23.8",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.1",
+    "@types/node": "^20.11.19",
+    "@types/react": "^18.2.56",
+    "@types/react-dom": "^18.2.19",
+    "@typescript-eslint/eslint-plugin": "^7.5.0",
+    "@typescript-eslint/parser": "^7.5.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.1.0",
+    "playwright": "^1.43.1",
+    "typescript": "^5.3.3",
+    "vitest": "^0.34.6"
+  }
+}

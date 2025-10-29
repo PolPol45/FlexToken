@@ -1,0 +1,166 @@
+{
+  "EURUSD": {
+    "price": 1.1632,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "EUR/USD",
+    "yahooTicker": "EURUSD=X",
+    "fmpTicker": "EURUSD",
+    "alphaTicker": "EUR/USD",
+    "invertChainlink": false
+  },
+  "GBPUSD": {
+    "price": 1.3321,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "GBP/USD",
+    "yahooTicker": "GBPUSD=X",
+    "fmpTicker": "GBPUSD",
+    "alphaTicker": "GBP/USD",
+    "invertChainlink": false
+  },
+  "CHFUSD": {
+    "price": 1.2555,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "CHF/USD",
+    "yahooTicker": "CHFUSD=X",
+    "fmpTicker": "CHFUSD",
+    "alphaTicker": "CHF/USD",
+    "invertChainlink": false
+  },
+  "SEKUSD": {
+    "price": 0.1067,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "SEK/USD",
+    "yahooTicker": "SEKUSD=X",
+    "fmpTicker": "SEKUSD",
+    "alphaTicker": "SEK/USD",
+    "invertChainlink": false
+  },
+  "NOKUSD": {
+    "price": 0.1003,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "NOK/USD",
+    "yahooTicker": "NOKUSD=X",
+    "fmpTicker": "NOKUSD",
+    "alphaTicker": "NOK/USD",
+    "invertChainlink": false
+  },
+  "JPYUSD": {
+    "price": 0.0065,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "JPY/USD",
+    "yahooTicker": "JPYUSD=X",
+    "fmpTicker": "JPYUSD",
+    "alphaTicker": "JPY/USD",
+    "invertChainlink": false
+  },
+  "CNYUSD": {
+    "price": 0.1404,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "CNY/USD",
+    "yahooTicker": "CNYUSD=X",
+    "fmpTicker": "CNYUSD",
+    "alphaTicker": "CNY/USD",
+    "invertChainlink": false
+  },
+  "KRWUSD": {
+    "price": 0.0007,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "KRW/USD",
+    "yahooTicker": "KRWUSD=X",
+    "fmpTicker": "KRWUSD",
+    "alphaTicker": "KRW/USD",
+    "invertChainlink": false
+  },
+  "SGDUSD": {
+    "price": 0.7711,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "SGD/USD",
+    "yahooTicker": "SGDUSD=X",
+    "fmpTicker": "SGDUSD",
+    "alphaTicker": "SGD/USD",
+    "invertChainlink": false
+  },
+  "BNDX": {
+    "price": 49.78,
+    "decimals": 8,
+    "source": "alpha",
+    "twelveTicker": "BNDX",
+    "yahooTicker": "BNDX",
+    "polygonTicker": "BNDX",
+    "fmpTicker": "BNDX",
+    "alphaTicker": "BNDX",
+    "invertChainlink": false
+  },
+  "IEGA": {
+    "price": 111.24,
+    "decimals": 8,
+    "source": "google",
+    "twelveTicker": "IEGA:XAMS",
+    "yahooTicker": "IEGA.AS",
+    "polygonTicker": "IEGA.AS",
+    "fmpTicker": "IEGA.AS",
+    "alphaTicker": "IEGA.AS",
+    "invertChainlink": false
+  },
+  "AGGH": {
+    "price": 4.9596,
+    "decimals": 8,
+    "source": "google",
+    "twelveTicker": "AGGH:XAMS",
+    "yahooTicker": "AGGH.AS",
+    "polygonTicker": "AGGH.AS",
+    "fmpTicker": "AGGH.AS",
+    "alphaTicker": "AGGH.AS",
+    "invertChainlink": false
+  },
+  "2821.HK": {
+    "price": 114,
+    "decimals": 8,
+    "source": "google",
+    "twelveTicker": "2821:HK",
+    "yahooTicker": "2821.HK",
+    "polygonTicker": "2821.HK",
+    "fmpTicker": "2821.HK",
+    "alphaTicker": "2821.HK",
+    "invertChainlink": false
+  },
+  "XAUUSD": {
+    "price": 4111.21,
+    "decimals": 8,
+    "source": "twelve",
+    "twelveTicker": "XAU/USD",
+    "yahooTicker": "XAUUSD=X",
+    "fmpTicker": "XAUUSD",
+    "alphaTicker": "XAU/USD",
+    "invertChainlink": false
+  },
+  "BTCUSD": {
+    "price": 113569.9,
+    "decimals": 8,
+    "source": "twelve",
+    "twelveTicker": "BTC/USD",
+    "yahooTicker": "BTC-USD",
+    "fmpTicker": "BTCUSD",
+    "alphaTicker": "BTC/USD",
+    "invertChainlink": false
+  },
+  "ETHUSD": {
+    "price": 4070.31,
+    "decimals": 8,
+    "source": "twelve",
+    "twelveTicker": "ETH/USD",
+    "yahooTicker": "ETH-USD",
+    "fmpTicker": "ETHUSD",
+    "alphaTicker": "ETH/USD",
+    "invertChainlink": false
+  }
+}

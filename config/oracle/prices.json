@@ -1,0 +1,92 @@
+{
+  "EURUSD": {
+    "price": 1.16265551,
+    "updatedAt": "2025-10-26T19:23:17.194Z",
+    "provider": "Google"
+  },
+  "GBPUSD": {
+    "price": 1.33059993,
+    "updatedAt": "2025-10-26T19:23:17.583Z",
+    "provider": "Google"
+  },
+  "CHFUSD": {
+    "price": 1.255094,
+    "updatedAt": "2025-10-26T19:23:17.996Z",
+    "provider": "Google"
+  },
+  "SEKUSD": {
+    "price": 0.1064707,
+    "updatedAt": "2025-10-26T19:23:18.467Z",
+    "provider": "Google"
+  },
+  "NOKUSD": {
+    "price": 0.09990678,
+    "updatedAt": "2025-10-26T19:23:19.049Z",
+    "provider": "Google"
+  },
+  "JPYUSD": {
+    "price": 0.00653849046,
+    "updatedAt": "2025-10-26T19:23:19.374Z",
+    "provider": "Google"
+  },
+  "CNYUSD": {
+    "price": 0.140418869,
+    "updatedAt": "2025-10-26T19:23:19.728Z",
+    "provider": "Google"
+  },
+  "KRWUSD": {
+    "price": 0.0006949429,
+    "updatedAt": "2025-10-26T19:23:20.039Z",
+    "provider": "Google"
+  },
+  "SGDUSD": {
+    "price": 0.7709511,
+    "updatedAt": "2025-10-26T19:23:20.359Z",
+    "provider": "Google"
+  },
+  "PLNUSD": {
+    "price": 3.6479987625988195,
+    "updatedAt": "2025-10-26T19:23:20.814Z",
+    "provider": "Google"
+  },
+  "INRUSD": {
+    "price": 87.83649061598852,
+    "updatedAt": "2025-10-26T19:23:21.233Z",
+    "provider": "Google"
+  },
+  "BNDX": {
+    "price": 49.78,
+    "updatedAt": "2025-10-26T19:23:21.307Z",
+    "provider": "Cache"
+  },
+  "IEGA": {
+    "price": 111.24,
+    "updatedAt": "2025-10-26T19:23:21.600Z",
+    "provider": "Cache"
+  },
+  "AGGH": {
+    "price": 4.9596,
+    "updatedAt": "2025-10-26T19:23:21.625Z",
+    "provider": "Cache"
+  },
+  "2821.HK": {
+    "price": 114,
+    "updatedAt": "2025-10-26T19:23:21.683Z",
+    "provider": "Cache"
+  },
+  "XAUUSD": {
+    "price": 1900,
+    "updatedAt": "2025-10-26T19:23:22.001Z",
+    "provider": "Cache"
+  },
+  "BTCUSD": {
+    "price": 40000,
+    "updatedAt": "2025-10-26T19:23:22.030Z",
+    "provider": "Cache"
+  },
+  "ETHUSD": {
+    "price": 2500,
+    "updatedAt": "2025-10-26T19:23:22.061Z",
+    "provider": "Cache"
+  }
+}

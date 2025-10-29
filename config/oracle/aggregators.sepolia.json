@@ -1,0 +1,33 @@
+{
+  "EURUSD": {
+    "aggregator": "0x1a81afB8146aeFfCFc5E50e8479e826E7D55b910",
+    "decimals": 8,
+    "heartbeat": 86400
+  },
+  "GBPUSD": {
+    "aggregator": "0x91FAB41F5f3bE955963a986366edAcff1aaeaa83",
+    "decimals": 8,
+    "heartbeat": 86400
+  },
+  "JPYUSD": {
+    "aggregator": "0x8A6af2B75F23831ADc973ce6288e5329F63D86c6",
+    "decimals": 8,
+    "invert": true,
+    "heartbeat": 86400
+  },
+  "XAUUSD": {
+    "aggregator": "0xC5981F461d74c46eB4b0CF3f4Ec79f025573B0Ea",
+    "decimals": 8,
+    "heartbeat": 86400
+  },
+  "BTCUSD": {
+    "aggregator": "0x1b44F3514812d835EB1BDB0acB33d3fA3351Ee43",
+    "decimals": 8,
+    "heartbeat": 86400
+  },
+  "ETHUSD": {
+    "aggregator": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+    "decimals": 8,
+    "heartbeat": 86400
+  }
+}

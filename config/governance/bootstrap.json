@@ -1,0 +1,10 @@
+{
+  "defaultAdmin": "0x9B5B9E4A5b37E8c3f6A4DF8192F8aDA5B51Ca4eC",
+  "acceptPendingAdmin": false,
+  "revokeDeployer": true,
+  "roles": {
+    "TREASURY_ROLE": "0x1F3F5F82F764Ae3D5A70f7a342E3a36b6D3162b1",
+    "ORACLE_MANAGER_ROLE": "0xA1eE2B0edF149f2c91a4b55732D3E43d85BAf970",
+    "RESERVE_AUDITOR_ROLE": "0xB2dE5E1e4a0715B3B2affc37c77C2d1D78aCC4cE"
+  }
+}

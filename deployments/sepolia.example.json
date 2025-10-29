@@ -1,0 +1,84 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "timestamp": "2025-10-25T20:56:33.729Z",
+  "deployer": "0xF4569BC729C62a2eD036F0A3fA66EDf842F14574",
+  "addresses": {
+    "BasketManager": "0x3A5B7B8EAd57e05113935fA01F952A8DBED4D962",
+    "BaseReserveAsset": "0x4db69EAb61Bcc0e22CAE9074D482589eeC03B00d",
+    "MedianOracle": "0xfE2FDf4D7EA409C0f4fd3461cc40D16D2eeA06ab",
+    "BasketTokens": {
+      "EUFX": "0x0000000000000000000000000000000000000000",
+      "ASFX": "0x0000000000000000000000000000000000000000",
+      "EUBOND": "0x0000000000000000000000000000000000000000",
+      "ASBOND": "0x0000000000000000000000000000000000000000",
+      "EUAS": "0x0000000000000000000000000000000000000000"
+    }
+  },
+  "config": {
+    "baseAsset": {
+      "symbol": "mUSD",
+      "decimals": 18
+    },
+    "baskets": {
+      "EUFX": {
+        "region": "0",
+        "strategy": "0",
+        "stalenessThreshold": 0,
+        "rebalanceInterval": 0,
+        "weights": {}
+      },
+      "ASFX": {
+        "region": "1",
+        "strategy": "0",
+        "stalenessThreshold": 0,
+        "rebalanceInterval": 0,
+        "weights": {}
+      },
+      "EUBOND": {
+        "region": "0",
+        "strategy": "1",
+        "stalenessThreshold": 0,
+        "rebalanceInterval": 0,
+        "weights": {}
+      },
+      "ASBOND": {
+        "region": "1",
+        "strategy": "1",
+        "stalenessThreshold": 0,
+        "rebalanceInterval": 0,
+        "weights": {}
+      },
+      "EUAS": {
+        "region": "2",
+        "strategy": "2",
+        "stalenessThreshold": 0,
+        "rebalanceInterval": 0,
+        "weights": {}
+      }
+    }
+  },
+  "roles": {
+    "0x0000000000000000000000000000000000000000000000000000000000000000": [
+      "0xF4569BC729C62a2eD036F0A3fA66EDf842F14574"
+    ],
+    "TREASURY_ROLE": [
+      "0xF4569BC729C62a2eD036F0A3fA66EDf842F14574"
+    ],
+    "ORACLE_MANAGER_ROLE": [
+      "0xF4569BC729C62a2eD036F0A3fA66EDf842F14574"
+    ],
+    "RESERVE_AUDITOR_ROLE": [
+      "0xF4569BC729C62a2eD036F0A3fA66EDf842F14574"
+    ],
+    "DEFAULT_ADMIN_ROLE": [
+      "0xF4569BC729C62a2eD036F0A3fA66EDf842F14574"
+    ]
+  },
+  "verification": {
+    "verified": false,
+    "etherscanLinks": {
+      "BasketManager": "https://sepolia.etherscan.io/address/0x3A5B7B8EAd57e05113935fA01F952A8DBED4D962"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "filter_paths": ["node_modules/", "test/", "scripts/"],
+  "exclude": ["naming-convention", "solc-version"],
+  "triage_mode": false
+}

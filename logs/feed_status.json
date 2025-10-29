@@ -1,0 +1,92 @@
+{
+  "EURUSD": {
+    "provider": "Google",
+    "price": 1.16265551,
+    "timestamp": "2025-10-26T19:23:17.195Z"
+  },
+  "GBPUSD": {
+    "provider": "Google",
+    "price": 1.33059993,
+    "timestamp": "2025-10-26T19:23:17.584Z"
+  },
+  "CHFUSD": {
+    "provider": "Google",
+    "price": 1.255094,
+    "timestamp": "2025-10-26T19:23:17.997Z"
+  },
+  "SEKUSD": {
+    "provider": "Google",
+    "price": 0.1064707,
+    "timestamp": "2025-10-26T19:23:18.468Z"
+  },
+  "NOKUSD": {
+    "provider": "Google",
+    "price": 0.09990678,
+    "timestamp": "2025-10-26T19:23:19.050Z"
+  },
+  "JPYUSD": {
+    "provider": "Google",
+    "price": 0.00653849046,
+    "timestamp": "2025-10-26T19:23:19.375Z"
+  },
+  "CNYUSD": {
+    "provider": "Google",
+    "price": 0.140418869,
+    "timestamp": "2025-10-26T19:23:19.728Z"
+  },
+  "KRWUSD": {
+    "provider": "Google",
+    "price": 0.0006949429,
+    "timestamp": "2025-10-26T19:23:20.040Z"
+  },
+  "SGDUSD": {
+    "provider": "Google",
+    "price": 0.7709511,
+    "timestamp": "2025-10-26T19:23:20.360Z"
+  },
+  "PLNUSD": {
+    "provider": "Google",
+    "price": 3.6479987625988195,
+    "timestamp": "2025-10-26T19:23:20.815Z"
+  },
+  "INRUSD": {
+    "provider": "Google",
+    "price": 87.83649061598852,
+    "timestamp": "2025-10-26T19:23:21.234Z"
+  },
+  "BNDX": {
+    "provider": "Cache",
+    "price": 49.78,
+    "timestamp": "2025-10-26T19:23:21.307Z"
+  },
+  "IEGA": {
+    "provider": "Cache",
+    "price": 111.24,
+    "timestamp": "2025-10-26T19:23:21.601Z"
+  },
+  "AGGH": {
+    "provider": "Cache",
+    "price": 4.9596,
+    "timestamp": "2025-10-26T19:23:21.626Z"
+  },
+  "2821.HK": {
+    "provider": "Cache",
+    "price": 114,
+    "timestamp": "2025-10-26T19:23:21.683Z"
+  },
+  "XAUUSD": {
+    "provider": "Cache",
+    "price": 1900,
+    "timestamp": "2025-10-26T19:23:22.002Z"
+  },
+  "BTCUSD": {
+    "provider": "Cache",
+    "price": 40000,
+    "timestamp": "2025-10-26T19:23:22.031Z"
+  },
+  "ETHUSD": {
+    "provider": "Cache",
+    "price": 2500,
+    "timestamp": "2025-10-26T19:23:22.062Z"
+  }
+}
