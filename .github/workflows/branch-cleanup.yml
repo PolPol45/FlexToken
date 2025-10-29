@@ -148,7 +148,7 @@ jobs:
           echo "**Summary:** $DELETED_COUNT deleted, $FAILED_COUNT failed" >> merged-analysis.md
           
       - name: Upload Analysis Report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: branch-cleanup-report-${{ inputs.mode }}
           path: |
