@@ -69,7 +69,7 @@
     "@openzeppelin/contracts": "^5.0.0",
     "axios": "^1.11.0",
     "dotenv": "^17.2.2",
-    "googleapis": "^141.0.0",
+    "googleapis": "^168.0.0",
     "yaml": "^2.4.5"
   },
   "devDependencies": {
