@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TV Volume Guard</string>
+    <string name="enable_label">Attiva riduzione automatica durante pubblicità</string>
+    <string name="monitoring_on">Monitoraggio attivo</string>
+    <string name="monitoring_off">Monitoraggio non attivo</string>
+    <string name="detected_ad">Pubblicità rilevata: volume ridotto</string>
+    <string name="program_normal">Programma normale: volume ripristinato</string>
+    <string name="reduction_label">Riduzione volume: %1$d%%</string>
+    <string name="reduction_label_default">Riduzione volume: 30%</string>
+    <string name="simulate_program">Simula loudness programma</string>
+    <string name="simulate_ad">Simula loudness pubblicità</string>
+    <string name="disclaimer">Nota: su Android TV il controllo completo dell'audio dipende dalle API disponibili sul dispositivo e dai permessi del produttore.</string>
+</resources>
